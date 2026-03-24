@@ -1,0 +1,4 @@
+[toolchain]
+# Note: The error occurs on 1.93 and 1.94, but not on 1.92.0.
+# The channel i set to 1.94.0 to ensure the error is reproducible.
+channel = "1.94.0"

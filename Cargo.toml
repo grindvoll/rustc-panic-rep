@@ -1,0 +1,21 @@
+[workspace]
+resolver = "3"
+
+#members = ["blueprint", "blueprint-derive", "blueprint-derive-core"]
+members = ["mycrate", "mycrate-derive", "mycrate-derive-core"]
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.94.0"
+
+[workspace.dependencies]
+criterion = "0.8"
+#darling = "0.23"
+ordered-float = "5"
+proc-macro2 = "1.0"
+proptest = "1.6"
+quote = "1.0"
+regex = "1"
+serde = "1"
+serde_json = "1"
+syn = "2"
